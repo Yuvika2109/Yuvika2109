@@ -22,12 +22,9 @@ I'm a Computer Science undergraduate who builds intelligent, usable applications
 - 🏢 **Previously interned at:** PayU (Wibmo), JA Assure, IIT Kharagpur and Tata Steel Downstream Products
 - 🎓 **Education:** B.Tech in Computer Science and Engineering at SRMIST, Chennai, with a CGPA of 9.88/10
 - 💻 **Software Development:** Full-stack web apps, REST APIs and databases
-- 🤖 **Generative AI:** LLM applications, RAG systems and AI chatbots
 - 📊 **Machine Learning:** Predictive modelling, NLP and end-to-end pipelines
-- 🔬 **Research:** Applied ML for sustainability and manufacturing
 - 📄 **Publications:** IEEE conference paper on satellite-based methane detection, and an ASME book chapter on data-driven manufacturing
-- 📜 **Certifications:** AWS AI Practitioner, SAP Generative AI Developer, ServiceNow CAD and CSA, NPTEL Programming in Java
-- 🌱 **Exploring:** Graph neural networks, neural ODEs and fairness in AI
+- 📜 **Certifications:** AWS AI Practitioner, SAP Generative AI Developer, ServiceNow CAD and CSA
 - 🤝 **Open to:** AI/ML, GenAI and software development collaborations
 
 ---
